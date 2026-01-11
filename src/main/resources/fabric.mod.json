@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "slot-kick",
+  "version": "${version}",
+  "name": "Slot Kick",
+  "description": "kick using UpdateSelectedSlot packet",
+  "authors": [
+    "Vykko & Vekko"
+  ],
+  "contact": {
+    "sources": "https://github.com/xTeyir/slot-kick"
+  },
+  "icon": "assets/slot-kick/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.xteyir.slotkick.SlotKickAddon"
+    ]
+  },
+  "mixins": [
+    "slot-kick.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "138,0,196",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.4",
+    "meteor-client": "*"
+  }
+}
