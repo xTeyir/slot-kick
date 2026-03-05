@@ -9,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "slot-kick"
+rootProject.name = "tuff-utilities"

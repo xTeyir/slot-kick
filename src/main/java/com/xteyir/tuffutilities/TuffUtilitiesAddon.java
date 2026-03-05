@@ -1,20 +1,20 @@
-package com.xteyir.slotkick;
+package com.xteyir.tuffutilities;
 
-import com.xteyir.slotkick.commands.SlotkickCommand;
+import com.xteyir.tuffutilities.commands.TestPacketCommand;
 import com.mojang.logging.LogUtils;
 import meteordevelopment.meteorclient.addons.GithubRepo;
 import meteordevelopment.meteorclient.addons.MeteorAddon;
 import meteordevelopment.meteorclient.commands.Commands;
 import org.slf4j.Logger;
 
-public class SlotKickAddon extends MeteorAddon {
+public class TuffUtilitiesAddon extends MeteorAddon {
     public static final Logger LOG = LogUtils.getLogger();
 
     @Override
     public void onInitialize() {
-        LOG.info("Initializing Slot Kick Addon");
+        LOG.info("Initializing Tuff Utilities Addon");
 
-        Commands.add(new SlotkickCommand());
+        Commands.add(new TestPacketCommand());
     }
 
     @Override
@@ -24,11 +24,11 @@ public class SlotKickAddon extends MeteorAddon {
 
     @Override
     public String getPackage() {
-        return "com.xteyir.slotkick";
+        return "com.xteyir.tuffutilities";
     }
 
     @Override
     public GithubRepo getRepo() {
-        return new GithubRepo("xTeyir", "slot-kick");
+        return new GithubRepo("xTeyir", "tuff-utilities");
     }
 }

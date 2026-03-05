@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "slot-kick",
+  "id": "tuff-utilities",
   "version": "${version}",
-  "name": "Slot Kick",
-  "description": "kick using UpdateSelectedSlot packet",
+  "name": "Tuff Utilities",
+  "description": "Comprehensive testpacket command for server pentesting, including select_slot and more",
   "authors": [
     "Vykko & Vekko"
   ],
   "contact": {
-    "sources": "https://github.com/xTeyir/slot-kick"
+    "sources": "https://github.com/xTeyir/tuff-utilities"
   },
-  "icon": "assets/slot-kick/icon.png",
+  "icon": "assets/tuff-utilities/icon.png",
   "environment": "client",
   "entrypoints": {
     "meteor": [
-      "com.xteyir.slotkick.SlotKickAddon"
+      "com.xteyir.tuffutilities.TuffUtilitiesAddon"
     ]
   },
   "mixins": [
-    "slot-kick.mixins.json"
+    "tuff-utilities.mixins.json"
   ],
   "custom": {
     "meteor-client:color": "138,0,196",
